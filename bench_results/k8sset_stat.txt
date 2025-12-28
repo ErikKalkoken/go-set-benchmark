@@ -1,0 +1,36 @@
+goos: linux
+goarch: amd64
+cpu: Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz
+               │ bench_results/k8ssets.txt │       bench_results/goset.txt       │
+               │          sec/op           │   sec/op     vs base                │
+Membership-8                   8.024n ± 5%   7.670n ± 4%   -4.41% (p=0.006 n=10)
+Add-8                          227.4n ± 4%   222.6n ± 2%        ~ (p=0.143 n=10)
+Remove-8                       197.3n ± 1%   197.9n ± 2%        ~ (p=0.971 n=10)
+Union-8                       1045.9µ ± 3%   842.6µ ± 4%  -19.44% (p=0.000 n=10)
+Intersection-8                 634.7µ ± 4%   622.4µ ± 3%   -1.94% (p=0.035 n=10)
+Difference-8                   642.1µ ± 5%   620.0µ ± 3%   -3.44% (p=0.019 n=10)
+geomean                        7.317µ        6.920µ        -5.43%
+
+               │ bench_results/k8ssets.txt │        bench_results/goset.txt        │
+               │           B/op            │     B/op      vs base                 │
+Membership-8                  0.000 ± 0%       0.000 ± 0%       ~ (p=1.000 n=10) ¹
+Add-8                         47.50 ± 3%       46.00 ± 2%  -3.16% (p=0.022 n=10)
+Remove-8                      0.000 ± 0%       0.000 ± 0%       ~ (p=1.000 n=10) ¹
+Union-8                     818.8Ki ± 0%     811.8Ki ± 7%       ~ (p=1.000 n=10)
+Intersection-8              289.2Ki ± 0%     289.2Ki ± 0%       ~ (p=1.000 n=10)
+Difference-8                289.2Ki ± 0%     289.2Ki ± 0%       ~ (p=0.628 n=10)
+geomean                                  ²                 -0.67%                ²
+¹ all samples are equal
+² summaries must be >0 to compute geomean
+
+               │ bench_results/k8ssets.txt │       bench_results/goset.txt       │
+               │         allocs/op         │ allocs/op   vs base                 │
+Membership-8                  0.000 ± 0%     0.000 ± 0%       ~ (p=1.000 n=10) ¹
+Add-8                         0.000 ± 0%     0.000 ± 0%       ~ (p=1.000 n=10) ¹
+Remove-8                      0.000 ± 0%     0.000 ± 0%       ~ (p=1.000 n=10) ¹
+Union-8                       92.00 ± 0%     93.00 ± 6%       ~ (p=1.000 n=10)
+Intersection-8                48.00 ± 0%     48.00 ± 0%       ~ (p=1.000 n=10) ¹
+Difference-8                  48.00 ± 0%     48.00 ± 0%       ~ (p=1.000 n=10) ¹
+geomean                                  ²               +0.18%                ²
+¹ all samples are equal
+² summaries must be >0 to compute geomean

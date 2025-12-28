@@ -1,0 +1,66 @@
+goos: linux
+goarch: amd64
+pkg: github.com/ErikKalkoken/go-set-benchmark/goset
+cpu: Intel(R) Core(TM) i5-10210U CPU @ 1.60GHz
+BenchmarkMembership-8     	149019578	         8.001 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	154389676	         7.604 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	155568667	         8.008 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	151651330	         7.695 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	153085239	         7.655 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	155976795	        11.00 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	154076388	         7.613 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	153186300	         7.664 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	153597999	         7.675 ns/op	       0 B/op	       0 allocs/op
+BenchmarkMembership-8     	155264133	         7.635 ns/op	       0 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6849606	       227.3 ns/op	      45 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6553462	       224.9 ns/op	      46 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6330723	       221.3 ns/op	      47 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6519993	       219.5 ns/op	      46 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6069762	       224.1 ns/op	      49 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6595298	       219.7 ns/op	      45 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6636552	       213.3 ns/op	      45 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6552816	       219.2 ns/op	      46 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6603898	       223.8 ns/op	      45 B/op	       0 allocs/op
+BenchmarkAdd-8            	 6547760	       225.7 ns/op	      46 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8594058	       212.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8201457	       199.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8724273	       202.6 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 7488774	       202.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 7856973	       195.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8013020	       195.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8577619	       196.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8618517	       196.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 7951534	       199.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkRemove-8         	 8594972	       172.4 ns/op	       0 B/op	       0 allocs/op
+BenchmarkUnion-8          	    1526	    808987 ns/op	  812851 B/op	      91 allocs/op
+BenchmarkUnion-8          	    1298	    810407 ns/op	  812851 B/op	      91 allocs/op
+BenchmarkUnion-8          	    1258	    829677 ns/op	  812851 B/op	      91 allocs/op
+BenchmarkUnion-8          	    1263	    794168 ns/op	  775923 B/op	      87 allocs/op
+BenchmarkUnion-8          	    1192	    840563 ns/op	  849778 B/op	      95 allocs/op
+BenchmarkUnion-8          	    1171	    858217 ns/op	  886706 B/op	      99 allocs/op
+BenchmarkUnion-8          	    1485	    844597 ns/op	  849780 B/op	      95 allocs/op
+BenchmarkUnion-8          	    1228	    850701 ns/op	  886708 B/op	      99 allocs/op
+BenchmarkUnion-8          	    1137	    890939 ns/op	  886706 B/op	      99 allocs/op
+BenchmarkUnion-8          	    1512	    866645 ns/op	  812851 B/op	      91 allocs/op
+BenchmarkIntersection-8   	    2018	    604471 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1983	    604962 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1653	    626208 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1927	    594535 ns/op	  296121 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1890	    619198 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1635	    632533 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1658	    645078 ns/op	  296121 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1970	    608296 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1665	    625509 ns/op	  296121 B/op	      48 allocs/op
+BenchmarkIntersection-8   	    1888	    629855 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1980	    600388 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1732	    625169 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1963	    637888 ns/op	  296121 B/op	      48 allocs/op
+BenchmarkDifference-8     	    2007	    621529 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1666	    631895 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1668	    624501 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1677	    596473 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1672	    614608 ns/op	  296121 B/op	      48 allocs/op
+BenchmarkDifference-8     	    2022	    618436 ns/op	  296120 B/op	      48 allocs/op
+BenchmarkDifference-8     	    1656	    611122 ns/op	  296120 B/op	      48 allocs/op
+PASS
+ok  	github.com/ErikKalkoken/go-set-benchmark/goset	125.768s
